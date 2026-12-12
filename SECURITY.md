@@ -6,7 +6,7 @@ The latest release receives fixes. The project ships a container image and a pat
 
 ## Reporting a vulnerability
 
-Open a [private security advisory](https://github.com/daniel-gillis/runlet/security/advisories/new). Do not open a public issue for anything exploitable.
+Open a [private security advisory](https://github.com/dan-gillis-ai/runlet/security/advisories/new). Do not open a public issue for anything exploitable.
 
 Expect an acknowledgement within 72 hours. Fixes ship as a patch release with an advisory describing the impact and the affected versions.
 
