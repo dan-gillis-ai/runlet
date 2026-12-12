@@ -16,7 +16,7 @@ Use `runs-on: [runlet-runner]`, or mint the runner with every label the job requ
 Confirm the image is present or pullable:
 
 ```console
-$ docker image inspect ghcr.io/daniel-gillis/runlet-runner:0.1.0 >/dev/null && echo present
+$ docker image inspect ghcr.io/dan-gillis-ai/runlet-runner:0.1.0 >/dev/null && echo present
 ```
 
 A failed `docker run` is logged and the pass continues, so look for lines starting with `!`.
@@ -27,7 +27,7 @@ Run it in the foreground to see the agent's output:
 
 ```console
 $ docker run --rm -e RUNNER_JIT_CONFIG="$(cat /tmp/jit.txt)" \
-    ghcr.io/daniel-gillis/runlet-runner:0.1.0
+    ghcr.io/dan-gillis-ai/runlet-runner:0.1.0
 ```
 
 Common causes are an expired configuration, a configuration already used by another container, and a runner group id that does not exist in the repository.
@@ -41,7 +41,7 @@ $ docker run --rm \
     -e RUNNER_JIT_CONFIG="$(cat /tmp/jit.txt)" \
     -e RUNNER_PERFLOG=/tmp/perf \
     -v /tmp/perf:/tmp/perf \
-    ghcr.io/daniel-gillis/runlet-runner:0.1.0
+    ghcr.io/dan-gillis-ai/runlet-runner:0.1.0
 $ grep -E "SentJobToWorker|JobRequestRenewed" /tmp/perf/Runner.perf
 ```
 

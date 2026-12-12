@@ -26,7 +26,7 @@ Three runs per variant, one host, one job. Method and raw data are in [docs/perf
 ## Install
 
 ```console
-$ docker pull ghcr.io/daniel-gillis/runlet-runner:0.1.0
+$ docker pull ghcr.io/dan-gillis-ai/runlet-runner:0.1.0
 
 $ gh api -X POST repos/OWNER/REPO/actions/runners/generate-jitconfig \
     -f name=runlet-$(date +%s) -F runner_group_id=1 \
@@ -34,7 +34,7 @@ $ gh api -X POST repos/OWNER/REPO/actions/runners/generate-jitconfig \
   | jq -r .encoded_jit_config > /tmp/jit.txt
 
 $ docker run --rm -e RUNNER_JIT_CONFIG="$(cat /tmp/jit.txt)" \
-    ghcr.io/daniel-gillis/runlet-runner:0.1.0
+    ghcr.io/dan-gillis-ai/runlet-runner:0.1.0
 ```
 
 The runner registers, takes one job, and exits. Point a workflow at it with `runs-on: [runlet-runner]`. A JIT configuration's label list replaces the defaults, so adding `self-hosted` to `runs-on` will match nothing.
@@ -44,7 +44,7 @@ To serve more than one job, run the controller instead of a single container:
 ```console
 $ GITHUB_TOKEN=$(gh auth token) python3 controller/runletd.py \
     --repo OWNER/REPO --serve runlet-runner \
-    --image ghcr.io/daniel-gillis/runlet-runner:0.1.0 --min-warm 2 --max 8
+    --image ghcr.io/dan-gillis-ai/runlet-runner:0.1.0 --min-warm 2 --max 8
 ```
 
 The controller dispatches only jobs carrying a label explicitly listed in

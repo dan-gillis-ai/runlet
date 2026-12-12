@@ -100,7 +100,7 @@
 <section id="install">
   <div class="wrap">
     <h2>Install</h2>
-    <pre><code>docker pull ghcr.io/daniel-gillis/runlet-runner:0.1.0
+    <pre><code>docker pull ghcr.io/dan-gillis-ai/runlet-runner:0.1.0
 
 gh api -X POST repos/OWNER/REPO/actions/runners/generate-jitconfig \
   -f name=runlet-$(date +%s) -F runner_group_id=1 \
@@ -108,7 +108,7 @@ gh api -X POST repos/OWNER/REPO/actions/runners/generate-jitconfig \
   | jq -r .encoded_jit_config &gt; /tmp/jit.txt
 
 docker run --rm -e RUNNER_JIT_CONFIG="$(cat /tmp/jit.txt)" \
-  ghcr.io/daniel-gillis/runlet-runner:0.1.0</code></pre>
+  ghcr.io/dan-gillis-ai/runlet-runner:0.1.0</code></pre>
     <p class="note">
       A JIT configuration's labels replace the defaults, so the workflow must use
       <code>runs-on: [runlet-runner]</code> rather than including

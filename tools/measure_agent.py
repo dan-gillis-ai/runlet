@@ -212,7 +212,7 @@ def main(argv) -> int:
     ap.add_argument("--repo", required=True, help="owner/repo to measure")
     ap.add_argument("--workflow", default="bench-local.yml")
     ap.add_argument("--label", default="runlet-local")
-    ap.add_argument("--layout", default="/Users/lab/src/runner/_layout")
+    ap.add_argument("--layout", default=str(Path.home() / "src/runner/_layout"))
     ap.add_argument("--runs", type=int, default=1)
     args = ap.parse_args(argv)
     args_repo = args.repo

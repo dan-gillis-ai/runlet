@@ -182,7 +182,7 @@ def main(argv) -> int:
     live = None
     if args.runtime == "kubernetes":
         live = kubernetes_containers(os.environ.get("RUNLET_NAMESPACE", "default"),
-                                     os.environ.get("RUNLET_IMAGE", "ghcr.io/daniel-gillis/runlet-runner:0.1.0"))
+                                     os.environ.get("RUNLET_IMAGE", "ghcr.io/dan-gillis-ai/runlet-runner:0.1.0"))
 
     ledger = Ledger(path)
     try:
