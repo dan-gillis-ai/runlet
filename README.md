@@ -7,7 +7,7 @@
 <p align="center">Fast-start runners for GitHub Actions, built as a patch to the official agent.</p>
 
 <p align="center">
-  <a href="https://github.com/daniel-gillis/runlet/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/daniel-gillis/runlet/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/dan-gillis-ai/runlet/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/dan-gillis-ai/runlet/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="license" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="cold start" src="https://img.shields.io/badge/assign%20to%20first%20step-1470ms%20p50-informational">
 </p>
